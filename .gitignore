@@ -8,8 +8,8 @@ __pycache__/
 # VS Code
 .vscode/
 
-# Output images
-outputs/
+# # Output images
+# outputs/
 
 # System files
 Thumbs.db

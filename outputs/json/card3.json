@@ -1,0 +1,16 @@
+{
+    "document_detected": true,
+    "rotation_angle": 4.2,
+    "processing_time_ms": 1623.0,
+    "ocr_confidence": 0.659,
+    "image_width": 1000,
+    "image_height": 710,
+    "fields": {
+        "name": "dr. Rully Ferdiansyah; Sp.THT-BKL (K)",
+        "company": "RS EMC GRHA KEDOYA",
+        "job_title": null,
+        "address": null,
+        "phone": "150 789",
+        "email": "iinfo.kedoya@emc.id"
+    }
+}
